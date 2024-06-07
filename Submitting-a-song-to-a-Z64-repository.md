@@ -6,16 +6,42 @@ But, since Git is a complex command line tool, it can become a _very_ difficult 
 
 > DISCLAIMER: This tutorial is for submitting song to a music repository. It expects that you already have a song ready to upload. If you want to learn how to create a new song, [see this guide instead](https://gist.github.com/TheSoundDefense/128c933b629e972835afb25692f9cc2d).
 
+&nbsp;
+## 1. Create a GitHub account
 
-## Create a GitHub account
+Since you'll be using [GitHub](github.com) to contribute to the music repositories, you'll need to create an account there. Just go to the main GitHub page and select [Sign up](https://github.com/signup) button on the top right, and follow the steps to create your account and log in.
 
-Since you'll be using [GitHub](github.com) to contribute to the music repositories, you'll need to create an account there. Just go to the main GitHub page and select [Sign up](https://github.com/signup) button on the top right, and follow the steps to create your account.
+&nbsp;
+## 2. Fork the music repository
+
+To actually have permissions to push changes, you need to create a copy of the repository you want to contribute to, called a _Fork_. Go to the main page of the repository you want to contribute to. You will see a _Fork_ button on the top right. This will create a copy of said repository in your account. This will let you push changes on the future. 
+
+<img src="https://github.com/CristobalPenaloza/cristobalpenaloza.github.io/assets/41912913/09476e34-e486-413d-8f53-947363dd895e" width="560">
+
+&nbsp;
+> Repositories currently compatible with Z64 Sumission Form:
+> * [**Darunia's Joy**](https://github.com/DaruniasJoy/OoT-Custom-Sequences): DMCA-free music for Ocarina of Time Randomizer.
+> * [**Ganondorf's Organ**](https://github.com/GanondorfsOrgan/Ganondorfs-Organ): dangerous copyright critical music for Ocarina of Time Randomizer.
+
+&nbsp;
+## 3. Create an authorization token
+
+The submission form handles the uploading and pushing of changes for you. For that to work we need authorization. That can be granted through a _Personal Access Token_. This let's other apps control your account for automatization purposes.
+
+To create a token, go to your _Profile > Settings_. Then, scroll to the end of the left side menu, and go to _Developer Settings_. And finally, select the option _Personal access tokens_.
+
+<img src="https://github.com/CristobalPenaloza/cristobalpenaloza.github.io/assets/41912913/9af698f2-a152-4d24-a34f-7e782ec3d8bb" width="240">
+<img src="https://github.com/CristobalPenaloza/cristobalpenaloza.github.io/assets/41912913/703cd7c2-94d4-4a71-bd18-6a9e3adb3775" width="240">
+<img src="https://github.com/CristobalPenaloza/cristobalpenaloza.github.io/assets/41912913/35758ba7-0d07-4def-9989-4a13cf66aae1" width="240">
+
+&nbsp;
+Now you will be presented with two types of tokens. You need to choose which one depending on your circumstances and preferences.
 
 
-## Fork the music repositories
+### Tokens (classic)
 
 
 
 
-## Create an authorization token
+### Fine-grained tokens
 
