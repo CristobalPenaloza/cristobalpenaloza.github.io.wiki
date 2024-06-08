@@ -14,19 +14,19 @@ Since you'll be using [GitHub](github.com) to contribute to the music repositori
 &nbsp;
 ## 2. Fork the music repository
 
-To actually have permissions to push changes, you need to create a copy of the repository you want to contribute to, called a _Fork_. Go to the main page of the repository you want to contribute to. You will see a _Fork_ button on the top right. This will create a copy of said repository in your account. This will let you push changes on the future. 
+To actually have permissions to push changes, you need to create a copy of the repository you want to contribute to, called a _Fork_. Go to the main page of the repository. You will see a _Fork_ button on the top right. This will create a copy of said repository in your account. This will let you push changes on the future. 
 
 <img src="https://github.com/CristobalPenaloza/cristobalpenaloza.github.io/assets/41912913/09476e34-e486-413d-8f53-947363dd895e" width="560">
 
 &nbsp;
-> Repositories currently compatible with Z64 Sumission Form:
+> Public repositories currently compatible with Z64 Sumission Form:
 > * [**Darunia's Joy**](https://github.com/DaruniasJoy/OoT-Custom-Sequences): DMCA-free music for Ocarina of Time Randomizer.
 > * [**Ganondorf's Organ**](https://github.com/GanondorfsOrgan/Ganondorfs-Organ): dangerous copyright critical music for Ocarina of Time Randomizer.
 
 &nbsp;
 ## 3. Create an authorization token
 
-The submission form handles the uploading and pushing of changes for you. For that to work we need authorization. That can be granted through a _Personal Access Token_. This let's other apps control your account for automatization purposes.
+The submission form handles the upload process for you. For that to work we need authorization to use your GitHub account. That can be granted through a _Personal Access Token_. This let's other apps control your account for automatization purposes.
 
 To create a token, go to your _Profile > Settings_. Then, scroll to the end of the left side menu, and go to _Developer Settings_. And finally, select the option _Personal access tokens_.
 
@@ -37,11 +37,18 @@ To create a token, go to your _Profile > Settings_. Then, scroll to the end of t
 &nbsp;
 Now you will be presented with two types of tokens. You need to choose which one depending on your circumstances and preferences.
 
+### Fine-grained tokens
+
+These tokens let you control _exactly_ what the app is allowed to do, and to which repositories. These are ideal for developers who have multiple active repositories and want to prevent damage in the case the token gets stolen.
+
+In Repository Access, make sure to select the Only select repositories option, and from the dropdown, select the forks you've created in the last step.
+<img src="https://github.com/CristobalPenaloza/cristobalpenaloza.github.io/assets/41912913/41651089-fc96-4802-a3e5-12b8e2610f64" width="240">
+
 
 ### Tokens (classic)
 
 
 
 
-### Fine-grained tokens
+
 
