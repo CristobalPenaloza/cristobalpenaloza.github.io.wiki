@@ -30,18 +30,6 @@ To actually have permissions to push changes, you need to create a copy of the r
 
 The submission form handles the upload process for you. For that to work we need authorization to use your GitHub account. That can be granted through a _Personal Access Token_. This let's other apps control your account for automatization purposes.
 
-> For transparency, these are the all the API endpoints used in the submission form:
-> * `GET /user` to get information about the user _[None]_.
-> * `GET /users/{username}/repos` to get the repositories of the user _[Metadata-read]_.
-> * `GET /repos/{owner}/{repo}` to get the information of a single repository _[Metadata-read]_.
-> * `GET /repos/{owner}/{repo}/contents/{path}` to extract a single file from a repository _[Contents-read]_.
-> * `POST /repos/{owner}/{repo}/merge-upstream` to sync a fork _[Contents-write]_.
-> * `DELETE /repos/{owner}/{repo}/contents/{path}` to delete a single file from a repository _[Contents-write]_.
-> * `PUT /repos/{owner}/{repo}/contents/{path}` to add or update a file from a repository _[Contents-write]_.
-> * `GET /repos/{owner}/{repo}/pulls` to list active pull request of a repository _[Pull requests-read]_.
-> * `POST /repos/{owner}/{repo}/pulls` to create a new pull request for a repository _[Pull requests-write]_.
-> * `POST /repos/{owner}/{repo}/issues/{issue_number}/comments` to add comments on active pull request for a repository _[Issues-write + Pull requests-write]_.
-
 To create a token, go to your _Profile > Settings_. Then, scroll to the end of the left side menu, and go to _Developer Settings_. And finally, select the option _Personal access tokens_.
 
 <img src="https://github.com/CristobalPenaloza/cristobalpenaloza.github.io/assets/41912913/9af698f2-a152-4d24-a34f-7e782ec3d8bb" width="240">
@@ -74,6 +62,18 @@ In _Permissions_, you need to select the following options for the submission fo
      * _None_
 
 Finally, press the _Generate token_ button, this will led you to a page showing you the new token. Make sure to copy and store the token in a safe place, because you will never see it again. NEVER GIVE THIS TOKEN TO ANYONE! It's yours and yours alone.
+
+> For transparency, these are the all the API endpoints used in the submission form and how they correlat with the personal access token:
+> * `GET /user` to get information about the user _[None]_.
+> * `GET /users/{username}/repos` to get the repositories of the user _[Metadata-read]_.
+> * `GET /repos/{owner}/{repo}` to get the information of a single repository _[Metadata-read]_.
+> * `GET /repos/{owner}/{repo}/contents/{path}` to extract a single file from a repository _[Contents-read]_.
+> * `POST /repos/{owner}/{repo}/merge-upstream` to sync a fork _[Contents-write]_.
+> * `DELETE /repos/{owner}/{repo}/contents/{path}` to delete a single file from a repository _[Contents-write]_.
+> * `PUT /repos/{owner}/{repo}/contents/{path}` to add or update a file from a repository _[Contents-write]_.
+> * `GET /repos/{owner}/{repo}/pulls` to list active pull request of a repository _[Pull requests-read]_.
+> * `POST /repos/{owner}/{repo}/pulls` to create a new pull request for a repository _[Pull requests-write]_.
+> * `POST /repos/{owner}/{repo}/issues/{issue_number}/comments` to add comments on active pull request for a repository _[Issues-write + Pull requests-write]_.
 
 &nbsp;
 ## 4. Submit your song
