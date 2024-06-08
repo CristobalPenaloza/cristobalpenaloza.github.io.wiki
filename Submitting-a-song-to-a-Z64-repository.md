@@ -47,11 +47,13 @@ To create a token, go to your _Profile > Settings_. Then, scroll to the end of t
 <img src="https://github.com/CristobalPenaloza/cristobalpenaloza.github.io/assets/41912913/35758ba7-0d07-4def-9989-4a13cf66aae1" width="240">
 
 &nbsp;
-Now you will be presented with two types of tokens. You need to choose which one depending on your circumstances and preferences.
+Now you will be presented with two types of tokens. Even though the submission form is compatible with both types of tokens, it's highly recommended the use of _Fine-grained tokens_. So only those ones will be covered in this guide.
 
 ### Fine-grained tokens
 
 These tokens let you control _exactly_ what the app is allowed to do, and to which repositories. These are ideal for developers who have multiple active repositories and want to prevent damage in the case the token gets stolen.
+
+Go to Personal access token > Fine-grained tokens and press the _Generate new token_ button. This will open a registration form for the new token.
 
 In _Repository Access_, make sure to select the _Only select repositories option_, and from the dropdown, select _*only*_ the forks you've created in the last step.
 
@@ -67,10 +69,10 @@ In _Permissions_, you need to select the following options for the submission fo
 * Account permissions
      * _None_
 
-Finally, press the _Generate token_ button, this will led you to a page showing you the new token. Make sure to copy and store the token in a safe place, because you will never see it again. Also, never give this token to anyone! It's yours and yours alone.
+Finally, press the _Generate token_ button, this will led you to a page showing you the new token. Make sure to copy and store the token in a safe place, because you will never see it again. NEVER GIVE THIS TOKEN TO ANYONE! It's yours and yours alone.
 
-
-### Tokens (classic)
+&nbsp;
+## 4. Submit your song
 
 
 
