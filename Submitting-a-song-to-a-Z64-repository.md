@@ -28,6 +28,18 @@ To actually have permissions to push changes, you need to create a copy of the r
 
 The submission form handles the upload process for you. For that to work we need authorization to use your GitHub account. That can be granted through a _Personal Access Token_. This let's other apps control your account for automatization purposes.
 
+> For transparency, these are the all the API endpoints used in the submission form:
+> * `GET /user` to get information about the user _[None]_.
+> * `GET /users/{username}/repos` to get the repositories of the user _[Metadata-read]_.
+> * `GET /repos/{owner}/{repo}` to get the information of a single repository _[Metadata-read]_.
+> * `GET /repos/{owner}/{repo}/contents/{path}` to extract a single file from a repository _[Contents-read]_.
+> * `POST /repos/{owner}/{repo}/merge-upstream` to sync a fork _[Contents-write]_.
+> * `DELETE /repos/{owner}/{repo}/contents/{path}` to delete a single file from a repository _[Contents-write]_.
+> * `PUT /repos/{owner}/{repo}/contents/{path}` to add or update a file from a repository _[Contents-write]_.
+> * `GET /repos/{owner}/{repo}/pulls` to list active pull request of a repository _[Pull requests-read]_.
+> * `POST /repos/{owner}/{repo}/pulls` to create a new pull request for a repository _[Pull requests-write]_.
+> * `POST /repos/{owner}/{repo}/issues/{issue_number}/comments` to add comments on active pull request for a repository _[Issues-write + Pull requests-write]_.
+
 To create a token, go to your _Profile > Settings_. Then, scroll to the end of the left side menu, and go to _Developer Settings_. And finally, select the option _Personal access tokens_.
 
 <img src="https://github.com/CristobalPenaloza/cristobalpenaloza.github.io/assets/41912913/9af698f2-a152-4d24-a34f-7e782ec3d8bb" width="240">
@@ -41,8 +53,21 @@ Now you will be presented with two types of tokens. You need to choose which one
 
 These tokens let you control _exactly_ what the app is allowed to do, and to which repositories. These are ideal for developers who have multiple active repositories and want to prevent damage in the case the token gets stolen.
 
-In Repository Access, make sure to select the Only select repositories option, and from the dropdown, select the forks you've created in the last step.
-<img src="https://github.com/CristobalPenaloza/cristobalpenaloza.github.io/assets/41912913/41651089-fc96-4802-a3e5-12b8e2610f64" width="240">
+In _Repository Access_, make sure to select the _Only select repositories option_, and from the dropdown, select _*only*_ the forks you've created in the last step.
+
+<img src="https://github.com/CristobalPenaloza/cristobalpenaloza.github.io/assets/41912913/41651089-fc96-4802-a3e5-12b8e2610f64" width="520">
+
+In _Permissions_, you need to select the following options for the submission form to work:
+
+* Repository permissions
+     * **Contents**: `Read and write`
+     * **Issues**: `Read and write`
+     * **Metadata**: `Read-only`
+     * **Pull requests**: `Read and write`
+* Account permissions
+     * _None_
+
+Finally, press the _Generate token_ button, this will led you to a page showing you the new token. Make sure to copy and store the token in a safe place, because you will never see it again. Also, never give this token to anyone! It's yours and yours alone.
 
 
 ### Tokens (classic)
