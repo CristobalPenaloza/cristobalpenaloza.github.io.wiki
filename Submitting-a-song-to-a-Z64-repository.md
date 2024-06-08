@@ -4,6 +4,8 @@ To be able to contribute to a music repository, you need to be familiar with [Gi
 
 But, since Git is a complex command line tool, it can become a _very_ difficult to learn and use for new users. That's why we designed a tool so that everyone can use a more user-friendly web form for creating submissions!
 
+These steps only have to be performed one time. 
+
 > DISCLAIMER: This tutorial is for submitting song to a music repository. It expects that you already have a song ready to upload. If you want to learn how to create a new song, [see this guide instead](https://gist.github.com/TheSoundDefense/128c933b629e972835afb25692f9cc2d).
 
 &nbsp;
@@ -47,8 +49,10 @@ To create a token, go to your _Profile > Settings_. Then, scroll to the end of t
 <img src="https://github.com/CristobalPenaloza/cristobalpenaloza.github.io/assets/41912913/35758ba7-0d07-4def-9989-4a13cf66aae1" width="240">
 
 &nbsp;
+
 Now you will be presented with two types of tokens. Even though the submission form is compatible with both types of tokens, it's highly recommended the use of _Fine-grained tokens_. So only those ones will be covered in this guide.
 
+&nbsp;
 ### Fine-grained tokens
 
 These tokens let you control _exactly_ what the app is allowed to do, and to which repositories. These are ideal for developers who have multiple active repositories and want to prevent damage in the case the token gets stolen.
@@ -74,8 +78,6 @@ Finally, press the _Generate token_ button, this will led you to a page showing 
 &nbsp;
 ## 4. Submit your song
 
+And now we are done! You can just go back to the [Submission form](https://cristobalpenaloza.github.io/z64_submission_form.html) and use your new token there. The form will give you more instructions to submit your song.
 
-
-
-
-
+Of course, if you have any questions or issues, feel free to ask in the [Darunia's Joy Discord](https://discord.gg/EVpd499gkS) in the _help_ channel!
