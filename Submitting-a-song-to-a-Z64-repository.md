@@ -18,7 +18,7 @@ Since you'll be using [GitHub](github.com) to contribute to the music repositori
 
 To actually have permissions to push changes, you need to create a copy of the repository you want to contribute to, called a _Fork_. Go to the main page of the repository. You will see a _Fork_ button on the top right. This will create a copy of said repository in your account. This will let you push changes on the future. 
 
-<img src="https://github.com/CristobalPenaloza/cristobalpenaloza.github.io/assets/41912913/09476e34-e486-413d-8f53-947363dd895e" width="560">
+<img src="https://github.com/CristobalPenaloza/cristobalpenaloza.github.io/assets/41912913/09476e34-e486-413d-8f53-947363dd895e" width="720">
 
 &nbsp;
 > Public repositories currently compatible with Z64 Sumission Form:
@@ -63,7 +63,7 @@ In _Permissions_, you need to select the following options for the submission fo
 
 Finally, press the _Generate token_ button, this will led you to a page showing you the new token. Make sure to copy and store the token in a safe place, because you will never see it again. NEVER GIVE THIS TOKEN TO ANYONE! It's yours and yours alone.
 
-> For transparency, these are the all the API endpoints used in the submission form and how they correlat with the personal access token:
+> For transparency, these are the all the API endpoints used in the submission form and how they correlate with the personal access token:
 > * `GET /user` to get information about the user _[None]_.
 > * `GET /users/{username}/repos` to get the repositories of the user _[Metadata-read]_.
 > * `GET /repos/{owner}/{repo}` to get the information of a single repository _[Metadata-read]_.
