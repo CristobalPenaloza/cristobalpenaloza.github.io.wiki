@@ -54,6 +54,7 @@ In _Repository Access_, make sure to select the _Only select repositories option
 In _Permissions_, you need to select the following options for the submission form to work:
 
 * Repository permissions
+     * **Actions**: `Read and write`
      * **Contents**: `Read and write`
      * **Issues**: `Read and write`
      * **Metadata**: `Read-only`
