@@ -75,6 +75,7 @@ Finally, press the _Generate token_ button, this will led you to a page showing 
 > * `GET /repos/{owner}/{repo}/pulls` to list active pull request of a repository _[Pull requests-read]_.
 > * `POST /repos/{owner}/{repo}/pulls` to create a new pull request for a repository _[Pull requests-write]_.
 > * `POST /repos/{owner}/{repo}/issues/{issue_number}/comments` to add comments on active pull request for a repository _[Issues-write + Pull requests-write]_.
+> * `POST /repos/{owner}/{repo}/actions/workflows/{workflow_id}/dispatches` to dispatch automated workflows (only needed for owners of repositories) _[Actions-write]_.
 
 &nbsp;
 ## 4. Submit your song
