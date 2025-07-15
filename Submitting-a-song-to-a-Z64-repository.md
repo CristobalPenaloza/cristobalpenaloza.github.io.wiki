@@ -40,22 +40,16 @@ To create a token, go to your _Profile > Settings_. Then, scroll to the end of t
 
 Now you will be presented with two types of tokens. Both types are compatible with the submission form, and both have advantages and disadvantages:
 
+* Fine-grained tokens:
+     * [+] More secure, since it can define very specific specific repositories and privileges.
+     * [-] Because of a bug with the GitHub API, it can't create nor modify pull requests. Since submitting a song to a repository requires pull requests, they can't be done through the submission form: it has to be done manually.
+
 * Classic tokens:
      * [+] Allows full compatibility with the submission form.
      * [-] More insecure, since it has to allow more privileges on your account than needed.
      * [-] Soon to be deprecated by GitHub.
 
-* Fine-grained tokens:
-     * [+] More secure, since it can define very specific specific repositories and privileges.
-     * [-] Because of a bug with the GitHub API, it can't create nor modify pull requests. Since submitting a song to a repository requires pull requests, they can't be done through the submission form: it has to be done manually.
-
 Please choose the right type of token for your needs. If in your GitHub account you have other important public repositories, then I highly recommend **Fine-grained tokens**. If you only have a GitHub account for custom music (_or you just like living on the edge_) then **Classic tokens** are for you.
-
-
-&nbsp;
-### Clasic tokens
-
-These tokens
 
 &nbsp;
 ### Fine-grained tokens
@@ -79,7 +73,16 @@ In _Permissions_, you need to select the following options for the submission fo
 * Account permissions
      * _None_
 
-Finally, press the _Generate token_ button, this will led you to a page showing you the new token. Make sure to copy and store the token in a safe place, because you will never see it again. NEVER GIVE THIS TOKEN TO ANYONE! It's yours and yours alone.
+Finally, press the _Generate token_ button, this will led you to a page showing you the new token. Make sure to copy and store the token in a safe place, because you will never see it again.
+
+&nbsp;
+### Clasic tokens
+
+These tokens
+
+***
+
+VERY IMPORTANT: **NEVER GIVE ANY TOKEN TO ANYONE!** It's yours and yours alone.
 
 > For transparency, these are the all the API endpoints used in the submission form and how they correlate with the personal access token:
 > * `GET /user` to get information about the user _[None]_.
