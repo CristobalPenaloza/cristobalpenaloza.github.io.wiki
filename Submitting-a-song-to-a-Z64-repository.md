@@ -38,7 +38,13 @@ To create a token, go to your _Profile > Settings_. Then, scroll to the end of t
 
 &nbsp;
 
-Now you will be presented with two types of tokens. Even though the submission form is compatible with both types of tokens, it's highly recommended the use of _Fine-grained tokens_. So only those ones will be covered in this guide.
+Now you will be presented with two types of tokens. Even though the submission form is compatible with both types of tokens, it's highly recommended the use of _Fine-grained tokens_, for added security to your account.
+> NOTICE: Because of a bug in the GitHub REST API, only classic tokens are allowed to create pull requests.
+
+&nbsp;
+### Tokens (classic)
+
+These tokens
 
 &nbsp;
 ### Fine-grained tokens
