@@ -52,7 +52,7 @@ Now you will be presented with two types of tokens. Both types are compatible wi
 Please choose the right type of token for your needs. If in your GitHub account you have other important public repositories, then I highly recommend **Fine-grained tokens**. If you only have a GitHub account for custom music (_or you just like living on the edge_) then **Classic tokens** are for you.
 
 &nbsp;
-### Fine-grained tokens
+### Option 1: Fine-grained tokens
 
 These tokens let you control _exactly_ what the app is allowed to do, and to which repositories. These are ideal for developers who have multiple active repositories and want to prevent damage in the case the token gets stolen.
 
@@ -76,7 +76,7 @@ In _Permissions_, you need to select the following options for the submission fo
 Finally, press the _Generate token_ button, this will led you to a page showing you the new token. Make sure to copy and store the token in a safe place, because you will never see it again.
 
 &nbsp;
-### Clasic tokens
+### Option 2: Classic tokens
 
 These tokens
 
