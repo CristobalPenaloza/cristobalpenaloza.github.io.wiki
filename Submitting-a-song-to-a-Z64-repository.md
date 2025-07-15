@@ -41,15 +41,15 @@ To create a token, go to your _Profile > Settings_. Then, scroll to the end of t
 Now you will be presented with two types of tokens. Both types are compatible with the submission form, and both have advantages and disadvantages:
 
 * Classic tokens:
-     + Allows full compatibility with the submission form.
-     - More insecure, since it has to allow more privileges on your account than needed.
-     - Soon to be deprecated by GitHub.
+     [+] Allows full compatibility with the submission form.
+     [-] More insecure, since it has to allow more privileges on your account than needed.
+     [-] Soon to be deprecated by GitHub.
 
 * Fine-grained tokens:
-     + More secure, since it can define very specific specific repositories and privileges.
-     - Because of a bug with the GitHub API, it can't create nor modify pull requests. Since submitting a song to a repository requires pull requests, they can't be done through the submission form: it has to be done manually.
+     [+] More secure, since it can define very specific specific repositories and privileges.
+     [-] Because of a bug with the GitHub API, it can't create nor modify pull requests. Since submitting a song to a repository requires pull requests, they can't be done through the submission form: it has to be done manually.
 
-Please choose the right type of token for your needs. If in your GitHub account you have other important public repositories, then I highly recommend _Fine-grained tokens_. If you only have a GitHub account for custom music (or if you like living on the edge) then _Classic tokens_ are for you.
+Please choose the right type of token for your needs. If in your GitHub account you have other important public repositories, then I highly recommend **Fine-grained tokens**. If you only have a GitHub account for custom music (_or you just like living on the edge_) then **Classic tokens** are for you.
 
 
 &nbsp;
