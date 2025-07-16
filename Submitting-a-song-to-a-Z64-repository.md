@@ -85,7 +85,8 @@ In _Select scopes_, you only need to select this options for the submission form
 * repo
      * **public_repo**
 
-<img width="1027" height="579" alt="image" src="https://github.com/user-attachments/assets/e8f437eb-37f7-4b00-a938-c7963e9efa42" />
+<img width="720" alt="image" src="https://github.com/user-attachments/assets/951c3445-3826-4144-b07d-621ecceda5b7" />
+
 
 Finally, press the _Generate token_ button, this will led you to a page showing you the new token. Make sure to copy and store the token in a safe place, because you will never see it again.
 
