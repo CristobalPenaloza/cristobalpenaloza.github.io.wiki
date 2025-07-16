@@ -41,8 +41,8 @@ To create a token, go to your _Profile > Settings_. Then, scroll to the end of t
 Now you will be presented with two types of tokens. Both types are compatible with the submission form, and both have advantages and disadvantages:
 
 * Fine-grained tokens:
-     * [+] More secure, since it can define very specific specific repositories and privileges.
-     * [-] Because of a bug with the GitHub API, it can't create nor modify pull requests. Since submitting a song to a repository requires pull requests, they can't be done through the submission form: it has to be done manually.
+     * [+] More secure, since it can define very specific privileges for specific repositories.
+     * [-] Because of a bug with the GitHub API, it cannot create or modify pull requests. Since submitting a song to a repository requires pull requests, they can't be done through the submission form: it has to be done manually.
 
 * Classic tokens:
      * [+] Allows full compatibility with the submission form.
@@ -54,9 +54,7 @@ Please choose the right type of token for your needs. If in your GitHub account 
 &nbsp;
 ### Option 1: Fine-grained tokens
 
-These tokens let you control _exactly_ what the app is allowed to do, and to which repositories. These are ideal for developers who have multiple active repositories and want to prevent damage in the case the token gets stolen.
-
-Go to Personal access token > Fine-grained tokens and press the _Generate new token_ button. This will open a registration form for the new token.
+Go to _Personal access tokens > Fine-grained tokens_ and press the _Generate new token_ button. This will open a registration form for the new token.
 
 In _Repository Access_, make sure to select the _Only select repositories option_, and from the dropdown, select _*only*_ the forks you've created in the last step.
 
@@ -78,7 +76,16 @@ Finally, press the _Generate token_ button, this will led you to a page showing 
 &nbsp;
 ### Option 2: Classic tokens
 
-These tokens
+Go to _Personal access tokens > Tokens (classic)_ and press the _Generate new token (classic)_ button. This will open a registration form for the new token.
+
+In _Repository Access_, make sure to select the _Only select repositories option_, and from the dropdown, select _*only*_ the forks you've created in the last step.
+
+In _Select scopes_, you only need to select this options for the submission form to work. You can leave everything else unselected.
+
+* repo
+     * **public_repo**
+
+Finally, press the _Generate token_ button, this will led you to a page showing you the new token. Make sure to copy and store the token in a safe place, because you will never see it again.
 
 ***
 
