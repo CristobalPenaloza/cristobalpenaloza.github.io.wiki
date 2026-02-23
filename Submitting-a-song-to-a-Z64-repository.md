@@ -68,6 +68,7 @@ In _Permissions_, you need to select the following options for the submission fo
      * **Issues**: `Read and write`
      * **Metadata**: `Read-only`
      * **Pull requests**: `Read and write`
+     * **Workflows**: `Read and write`
 * Account permissions
      * _None_
 
