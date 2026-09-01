@@ -24,6 +24,8 @@ To actually have permissions to push changes, you need to create a copy of the r
 > Public repositories currently compatible with Z64 Sumission Form:
 > * [**Darunia's Joy**](https://github.com/DaruniasJoy/OoT-Custom-Sequences): DMCA-free music for Ocarina of Time Randomizer.
 > * [**Ganondorf's Organ**](https://github.com/GanondorfsOrgan/Ganondorfs-Organ): dangerous copyright critical music for Ocarina of Time Randomizer.
+> * [**Japas Jams**](https://github.com/Japas-Jams/MM-Custom-Sequences): DMCA-free music for Majora's Mask Randomizer.
+> * [**Curiosity Shop Records**](https://github.com/CuriosityShopRecords/CuriosityShopRecords): dangerous copyright critical music for Majora's Mask Randomizer.
 
 &nbsp;
 ## 3. Create an authorization token
